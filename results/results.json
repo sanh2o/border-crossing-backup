@@ -1,0 +1,2104 @@
+{
+ "farm": [
+  [
+   "2021-01",
+   104
+  ],
+  [
+   "2021-02",
+   77
+  ],
+  [
+   "2021-03",
+   141
+  ],
+  [
+   "2021-04",
+   104
+  ],
+  [
+   "2021-05",
+   74
+  ],
+  [
+   "2021-06",
+   113
+  ],
+  [
+   "2021-07",
+   145
+  ],
+  [
+   "2021-08",
+   75
+  ],
+  [
+   "2021-09",
+   66
+  ],
+  [
+   "2021-10",
+   119
+  ],
+  [
+   "2021-11",
+   106
+  ],
+  [
+   "2021-12",
+   65
+  ],
+  [
+   "2022-01",
+   125
+  ],
+  [
+   "2022-02",
+   1922
+  ],
+  [
+   "2022-03",
+   60
+  ],
+  [
+   "2022-04",
+   45
+  ],
+  [
+   "2022-05",
+   68
+  ],
+  [
+   "2022-06",
+   47
+  ],
+  [
+   "2022-07",
+   58
+  ],
+  [
+   "2022-08",
+   60
+  ],
+  [
+   "2022-09",
+   59
+  ],
+  [
+   "2022-10",
+   52
+  ],
+  [
+   "2022-11",
+   82
+  ],
+  [
+   "2022-12",
+   36
+  ]
+ ],
+ "events": [
+  {
+   "name": "Detroit\u2013Windsor",
+   "days": "7 to 13 February",
+   "actual": 88133,
+   "expected": [
+    112735,
+    106135,
+    116158,
+    109833
+   ],
+   "missing": [
+    -24602,
+    -18002,
+    -28025,
+    -21700
+   ],
+   "net": [
+    3281,
+    12069,
+    4145,
+    8066
+   ],
+   "took": [
+    0.133,
+    0.148,
+    0.372,
+    0.67
+   ],
+   "top": [
+    {
+     "name": "Port Huron\u2013Sarnia",
+     "gain": [
+      4257,
+      8540,
+      5956,
+      7548
+     ],
+     "usual": 70863,
+     "feb": 72996
+    },
+    {
+     "name": "Buffalo\u2013Niagara Falls",
+     "gain": [
+      -1015,
+      3559,
+      -1632,
+      470
+     ],
+     "usual": 74860,
+     "feb": 67255
+    },
+    {
+     "name": "Sault Ste. Marie",
+     "gain": [
+      39,
+      -30,
+      -179,
+      48
+     ],
+     "usual": 3212,
+     "feb": 2633
+    }
+   ]
+  },
+  {
+   "name": "Sweetgrass\u2013Coutts",
+   "days": "29 January to 15 February",
+   "actual": 5662,
+   "expected": [
+    10526,
+    10100,
+    11166,
+    10603
+   ],
+   "missing": [
+    -4864,
+    -4438,
+    -5504,
+    -4941
+   ],
+   "net": [
+    2927,
+    3111,
+    1500,
+    3367
+   ],
+   "took": [
+    0.273,
+    0.602,
+    0.681,
+    0.701
+   ],
+   "top": [
+    {
+     "name": "Del Bonita",
+     "gain": [
+      1858,
+      1806,
+      1825,
+      1868
+     ],
+     "usual": 99,
+     "feb": 1922
+    },
+    {
+     "name": "Eastport\u2013Kingsgate",
+     "gain": [
+      449,
+      556,
+      -547,
+      757
+     ],
+     "usual": 5077,
+     "feb": 4709
+    },
+    {
+     "name": "Raymond\u2013Regway",
+     "gain": [
+      324,
+      401,
+      -3,
+      377
+     ],
+     "usual": 1385,
+     "feb": 1322
+    }
+   ]
+  },
+  {
+   "name": "Pembina\u2013Emerson",
+   "days": "10 to 16 February",
+   "actual": 12966,
+   "expected": [
+    18183,
+    17913,
+    18452,
+    17406
+   ],
+   "missing": [
+    -5217,
+    -4947,
+    -5486,
+    -4440
+   ],
+   "net": [
+    1533,
+    2616,
+    764,
+    2155
+   ],
+   "took": [
+    0.139,
+    0.294,
+    0.485,
+    0.529
+   ],
+   "top": [
+    {
+     "name": "Neche\u2013Gretna",
+     "gain": [
+      723,
+      791,
+      811,
+      815
+     ],
+     "usual": 547,
+     "feb": 1429
+    },
+    {
+     "name": "Warroad\u2013Sprague",
+     "gain": [
+      756,
+      752,
+      611,
+      753
+     ],
+     "usual": 551,
+     "feb": 1359
+    },
+    {
+     "name": "Dunseith\u2013Boissevain",
+     "gain": [
+      193,
+      455,
+      94,
+      423
+     ],
+     "usual": 2099,
+     "feb": 2267
+    }
+   ]
+  }
+ ],
+ "modes": [
+  "January and March",
+  "January only",
+  "November to January",
+  "January and April"
+ ],
+ "ports": [
+  {
+   "code": "3801",
+   "name": "Detroit\u2013Windsor",
+   "lat": 42.3119,
+   "lon": -83.074,
+   "day": 4278,
+   "fit": 0.269,
+   "left": 3129,
+   "nearest": "Port Huron\u2013Sarnia",
+   "minutes": 78,
+   "alts": [
+    [
+     "Port Huron\u2013Sarnia",
+     78,
+     1149
+    ]
+   ]
+  },
+  {
+   "code": "0901",
+   "name": "Buffalo\u2013Niagara Falls",
+   "lat": 42.9069,
+   "lon": -78.9056,
+   "day": 2336,
+   "fit": 0.0,
+   "left": 2336,
+   "nearest": "Port Huron\u2013Sarnia",
+   "minutes": 239,
+   "alts": []
+  },
+  {
+   "code": "3802",
+   "name": "Port Huron\u2013Sarnia",
+   "lat": 42.9986,
+   "lon": -82.4236,
+   "day": 2052,
+   "fit": 0.218,
+   "left": 1604,
+   "nearest": "Detroit\u2013Windsor",
+   "minutes": 82,
+   "alts": [
+    [
+     "Detroit\u2013Windsor",
+     82,
+     448
+    ]
+   ]
+  },
+  {
+   "code": "3004",
+   "name": "Blaine\u2013Surrey",
+   "lat": 49.0022,
+   "lon": -122.735,
+   "day": 910,
+   "fit": 0.296,
+   "left": 641,
+   "nearest": "Lynden\u2013Aldergrove",
+   "minutes": 31,
+   "alts": [
+    [
+     "Lynden\u2013Aldergrove",
+     31,
+     101
+    ],
+    [
+     "Sumas\u2013Abbotsford",
+     48,
+     168
+    ]
+   ]
+  },
+  {
+   "code": "3401",
+   "name": "Pembina\u2013Emerson",
+   "lat": 49.0003,
+   "lon": -97.237,
+   "day": 642,
+   "fit": 0.243,
+   "left": 487,
+   "nearest": "Neche\u2013Gretna",
+   "minutes": 37,
+   "alts": [
+    [
+     "Neche\u2013Gretna",
+     37,
+     32
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     62,
+     13
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     69,
+     37
+    ],
+    [
+     "Maida\u2013Windygates",
+     99,
+     18
+    ],
+    [
+     "Pinecreek\u2013Piney",
+     129,
+     4
+    ],
+    [
+     "Hannah\u2013Snowflake",
+     134,
+     1
+    ],
+    [
+     "Roseau\u2013South Junction",
+     147,
+     16
+    ],
+    [
+     "Sarles\u2013Crystal City",
+     150,
+     5
+    ],
+    [
+     "Warroad\u2013Sprague",
+     156,
+     29
+    ]
+   ]
+  },
+  {
+   "code": "0712",
+   "name": "Champlain\u2013Lacolle",
+   "lat": 45.0086,
+   "lon": -73.453,
+   "day": 699,
+   "fit": 0.465,
+   "left": 374,
+   "nearest": "Highgate Springs\u2013Philipsburg",
+   "minutes": 43,
+   "alts": [
+    [
+     "Highgate Springs\u2013Philipsburg",
+     43,
+     41
+    ],
+    [
+     "Trout River",
+     71,
+     37
+    ],
+    [
+     "Massena\u2013Cornwall",
+     105,
+     37
+    ],
+    [
+     "Derby Line\u2013Stanstead",
+     134,
+     124
+    ],
+    [
+     "Ogdensburg\u2013Prescott",
+     165,
+     61
+    ],
+    [
+     "Norton\u2013Stanhope",
+     176,
+     25
+    ]
+   ]
+  },
+  {
+   "code": "3310",
+   "name": "Sweetgrass\u2013Coutts",
+   "lat": 48.9983,
+   "lon": -111.96,
+   "day": 415,
+   "fit": 0.159,
+   "left": 349,
+   "nearest": "Del Bonita",
+   "minutes": 80,
+   "alts": [
+    [
+     "Del Bonita",
+     80,
+     60
+    ],
+    [
+     "Whitlash\u2013Aden",
+     96,
+     3
+    ],
+    [
+     "Piegan\u2013Carway",
+     128,
+     3
+    ]
+   ]
+  },
+  {
+   "code": "0708",
+   "name": "Alexandria Bay\u2013Lansdowne",
+   "lat": 44.3473,
+   "lon": -75.9833,
+   "day": 465,
+   "fit": 0.291,
+   "left": 330,
+   "nearest": "Ogdensburg\u2013Prescott",
+   "minutes": 51,
+   "alts": [
+    [
+     "Ogdensburg\u2013Prescott",
+     51,
+     61
+    ],
+    [
+     "Massena\u2013Cornwall",
+     105,
+     37
+    ],
+    [
+     "Trout River",
+     151,
+     37
+    ]
+   ]
+  },
+  {
+   "code": "0104",
+   "name": "Jackman\u2013Armstrong",
+   "lat": 45.806,
+   "lon": -70.397,
+   "day": 178,
+   "fit": 0.0,
+   "left": 178,
+   "nearest": "Derby Line\u2013Stanstead",
+   "minutes": 204,
+   "alts": []
+  },
+  {
+   "code": "3403",
+   "name": "Portal\u2013North Portal",
+   "lat": 48.999,
+   "lon": -102.549,
+   "day": 248,
+   "fit": 0.513,
+   "left": 121,
+   "nearest": "Northgate",
+   "minutes": 38,
+   "alts": [
+    [
+     "Northgate",
+     38,
+     45
+    ],
+    [
+     "Fortuna\u2013Oungre",
+     88,
+     24
+    ],
+    [
+     "Raymond\u2013Regway",
+     143,
+     24
+    ],
+    [
+     "Dunseith\u2013Boissevain",
+     178,
+     33
+    ]
+   ]
+  },
+  {
+   "code": "0115",
+   "name": "Calais\u2013St. Stephen",
+   "lat": 45.16,
+   "lon": -67.297,
+   "day": 141,
+   "fit": 0.43,
+   "left": 80,
+   "nearest": "Houlton\u2013Woodstock",
+   "minutes": 146,
+   "alts": [
+    [
+     "Houlton\u2013Woodstock",
+     146,
+     61
+    ]
+   ]
+  },
+  {
+   "code": "3302",
+   "name": "Eastport\u2013Kingsgate",
+   "lat": 48.9995,
+   "lon": -116.181,
+   "day": 127,
+   "fit": 0.455,
+   "left": 69,
+   "nearest": "Porthill\u2013Rykerts",
+   "minutes": 37,
+   "alts": [
+    [
+     "Porthill\u2013Rykerts",
+     37,
+     29
+    ],
+    [
+     "Roosville",
+     149,
+     13
+    ],
+    [
+     "Frontier\u2013Paterson",
+     159,
+     15
+    ]
+   ]
+  },
+  {
+   "code": "3803",
+   "name": "Sault Ste. Marie",
+   "lat": 46.508,
+   "lon": -84.361,
+   "day": 69,
+   "fit": 0.0,
+   "left": 69,
+   "nearest": "Port Huron\u2013Sarnia",
+   "minutes": 361,
+   "alts": []
+  },
+  {
+   "code": "3019",
+   "name": "Oroville\u2013Osoyoos",
+   "lat": 49.0,
+   "lon": -119.461,
+   "day": 60,
+   "fit": 0.0,
+   "left": 60,
+   "nearest": "Frontier\u2013Paterson",
+   "minutes": 200,
+   "alts": []
+  },
+  {
+   "code": "0106",
+   "name": "Houlton\u2013Woodstock",
+   "lat": 46.145,
+   "lon": -67.781,
+   "day": 221,
+   "fit": 0.743,
+   "left": 57,
+   "nearest": "Van Buren\u2013St. Leonard",
+   "minutes": 106,
+   "alts": [
+    [
+     "Van Buren\u2013St. Leonard",
+     106,
+     57
+    ],
+    [
+     "Calais\u2013St. Stephen",
+     141,
+     107
+    ]
+   ]
+  },
+  {
+   "code": "3009",
+   "name": "Sumas\u2013Abbotsford",
+   "lat": 49.0022,
+   "lon": -122.265,
+   "day": 324,
+   "fit": 0.994,
+   "left": 2,
+   "nearest": "Lynden\u2013Aldergrove",
+   "minutes": 26,
+   "alts": [
+    [
+     "Lynden\u2013Aldergrove",
+     26,
+     101
+    ],
+    [
+     "Blaine\u2013Surrey",
+     48,
+     221
+    ]
+   ]
+  },
+  {
+   "code": "3323",
+   "name": "Wild Horse",
+   "lat": 48.9995,
+   "lon": -110.215,
+   "day": 1,
+   "fit": 0.0,
+   "left": 1,
+   "nearest": "Whitlash\u2013Aden",
+   "minutes": 184,
+   "alts": []
+  },
+  {
+   "code": "0212",
+   "name": "Highgate Springs\u2013Philipsburg",
+   "lat": 45.0156,
+   "lon": -73.085,
+   "day": 264,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Champlain\u2013Lacolle",
+   "minutes": 41,
+   "alts": [
+    [
+     "Champlain\u2013Lacolle",
+     41,
+     256
+    ],
+    [
+     "Trout River",
+     103,
+     37
+    ],
+    [
+     "Derby Line\u2013Stanstead",
+     110,
+     124
+    ],
+    [
+     "Massena\u2013Cornwall",
+     137,
+     37
+    ],
+    [
+     "Norton\u2013Stanhope",
+     153,
+     25
+    ]
+   ]
+  },
+  {
+   "code": "0209",
+   "name": "Derby Line\u2013Stanstead",
+   "lat": 45.006,
+   "lon": -72.087,
+   "day": 207,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Norton\u2013Stanhope",
+   "minutes": 47,
+   "alts": [
+    [
+     "Norton\u2013Stanhope",
+     47,
+     25
+    ],
+    [
+     "Highgate Springs\u2013Philipsburg",
+     113,
+     41
+    ],
+    [
+     "Champlain\u2013Lacolle",
+     135,
+     256
+    ]
+   ]
+  },
+  {
+   "code": "0701",
+   "name": "Ogdensburg\u2013Prescott",
+   "lat": 44.733,
+   "lon": -75.458,
+   "day": 80,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Alexandria Bay\u2013Lansdowne",
+   "minutes": 55,
+   "alts": [
+    [
+     "Alexandria Bay\u2013Lansdowne",
+     55,
+     159
+    ],
+    [
+     "Massena\u2013Cornwall",
+     61,
+     37
+    ],
+    [
+     "Trout River",
+     108,
+     37
+    ],
+    [
+     "Champlain\u2013Lacolle",
+     166,
+     256
+    ]
+   ]
+  },
+  {
+   "code": "0704",
+   "name": "Massena\u2013Cornwall",
+   "lat": 44.99,
+   "lon": -74.739,
+   "day": 49,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Trout River",
+   "minutes": 47,
+   "alts": [
+    [
+     "Trout River",
+     47,
+     37
+    ],
+    [
+     "Ogdensburg\u2013Prescott",
+     62,
+     61
+    ],
+    [
+     "Champlain\u2013Lacolle",
+     107,
+     256
+    ],
+    [
+     "Alexandria Bay\u2013Lansdowne",
+     109,
+     159
+    ],
+    [
+     "Highgate Springs\u2013Philipsburg",
+     140,
+     41
+    ]
+   ]
+  },
+  {
+   "code": "3604",
+   "name": "International Falls\u2013Fort Frances",
+   "lat": 48.607,
+   "lon": -93.401,
+   "day": 38,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Baudette\u2013Rainy River",
+   "minutes": 86,
+   "alts": [
+    [
+     "Baudette\u2013Rainy River",
+     86,
+     17
+    ],
+    [
+     "Warroad\u2013Sprague",
+     153,
+     29
+    ],
+    [
+     "Roseau\u2013South Junction",
+     179,
+     16
+    ]
+   ]
+  },
+  {
+   "code": "3023",
+   "name": "Lynden\u2013Aldergrove",
+   "lat": 49.0022,
+   "lon": -122.485,
+   "day": 85,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Sumas\u2013Abbotsford",
+   "minutes": 25,
+   "alts": [
+    [
+     "Sumas\u2013Abbotsford",
+     25,
+     168
+    ],
+    [
+     "Blaine\u2013Surrey",
+     29,
+     221
+    ]
+   ]
+  },
+  {
+   "code": "3404",
+   "name": "Neche\u2013Gretna",
+   "lat": 48.9995,
+   "lon": -97.556,
+   "day": 15,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Walhalla\u2013Winkler",
+   "minutes": 41,
+   "alts": [
+    [
+     "Walhalla\u2013Winkler",
+     41,
+     37
+    ],
+    [
+     "Pembina\u2013Emerson",
+     42,
+     123
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     86,
+     13
+    ],
+    [
+     "Maida\u2013Windygates",
+     88,
+     18
+    ],
+    [
+     "Hannah\u2013Snowflake",
+     123,
+     1
+    ],
+    [
+     "Sarles\u2013Crystal City",
+     134,
+     5
+    ],
+    [
+     "Pinecreek\u2013Piney",
+     144,
+     4
+    ],
+    [
+     "Roseau\u2013South Junction",
+     162,
+     16
+    ],
+    [
+     "Warroad\u2013Sprague",
+     171,
+     29
+    ]
+   ]
+  },
+  {
+   "code": "3407",
+   "name": "Walhalla\u2013Winkler",
+   "lat": 48.999,
+   "lon": -97.908,
+   "day": 14,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Neche\u2013Gretna",
+   "minutes": 41,
+   "alts": [
+    [
+     "Neche\u2013Gretna",
+     41,
+     32
+    ],
+    [
+     "Maida\u2013Windygates",
+     70,
+     18
+    ],
+    [
+     "Pembina\u2013Emerson",
+     75,
+     123
+    ],
+    [
+     "Hannah\u2013Snowflake",
+     105,
+     1
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     116,
+     13
+    ],
+    [
+     "Sarles\u2013Crystal City",
+     122,
+     5
+    ],
+    [
+     "Pinecreek\u2013Piney",
+     170,
+     4
+    ],
+    [
+     "Dunseith\u2013Boissevain",
+     176,
+     33
+    ]
+   ]
+  },
+  {
+   "code": "3416",
+   "name": "Maida\u2013Windygates",
+   "lat": 49.0,
+   "lon": -98.365,
+   "day": 0,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Hannah\u2013Snowflake",
+   "minutes": 53,
+   "alts": [
+    [
+     "Hannah\u2013Snowflake",
+     53,
+     1
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     69,
+     37
+    ],
+    [
+     "Neche\u2013Gretna",
+     87,
+     32
+    ],
+    [
+     "Sarles\u2013Crystal City",
+     88,
+     5
+    ],
+    [
+     "Pembina\u2013Emerson",
+     102,
+     123
+    ],
+    [
+     "Dunseith\u2013Boissevain",
+     142,
+     33
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     143,
+     13
+    ]
+   ]
+  },
+  {
+   "code": "3408",
+   "name": "Hannah\u2013Snowflake",
+   "lat": 49.0,
+   "lon": -98.69,
+   "day": 0,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Maida\u2013Windygates",
+   "minutes": 51,
+   "alts": [
+    [
+     "Maida\u2013Windygates",
+     51,
+     18
+    ],
+    [
+     "Sarles\u2013Crystal City",
+     59,
+     5
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     105,
+     37
+    ],
+    [
+     "Neche\u2013Gretna",
+     123,
+     32
+    ],
+    [
+     "Dunseith\u2013Boissevain",
+     136,
+     33
+    ],
+    [
+     "Pembina\u2013Emerson",
+     139,
+     123
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     176,
+     13
+    ]
+   ]
+  },
+  {
+   "code": "3409",
+   "name": "Sarles\u2013Crystal City",
+   "lat": 49.0,
+   "lon": -98.99,
+   "day": 2,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Hannah\u2013Snowflake",
+   "minutes": 54,
+   "alts": [
+    [
+     "Hannah\u2013Snowflake",
+     54,
+     1
+    ],
+    [
+     "Maida\u2013Windygates",
+     88,
+     18
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     115,
+     37
+    ],
+    [
+     "Dunseith\u2013Boissevain",
+     121,
+     33
+    ],
+    [
+     "Neche\u2013Gretna",
+     133,
+     32
+    ],
+    [
+     "Pembina\u2013Emerson",
+     148,
+     123
+    ]
+   ]
+  },
+  {
+   "code": "3430",
+   "name": "Lancaster\u2013Tolstoi",
+   "lat": 49.0,
+   "lon": -96.8,
+   "day": 7,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Pembina\u2013Emerson",
+   "minutes": 73,
+   "alts": [
+    [
+     "Pembina\u2013Emerson",
+     73,
+     123
+    ],
+    [
+     "Neche\u2013Gretna",
+     86,
+     32
+    ],
+    [
+     "Pinecreek\u2013Piney",
+     92,
+     4
+    ],
+    [
+     "Roseau\u2013South Junction",
+     111,
+     16
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     116,
+     37
+    ],
+    [
+     "Warroad\u2013Sprague",
+     119,
+     29
+    ],
+    [
+     "Maida\u2013Windygates",
+     141,
+     18
+    ],
+    [
+     "Hannah\u2013Snowflake",
+     176,
+     1
+    ],
+    [
+     "Baudette\u2013Rainy River",
+     178,
+     17
+    ]
+   ]
+  },
+  {
+   "code": "3425",
+   "name": "Pinecreek\u2013Piney",
+   "lat": 49.0,
+   "lon": -95.98,
+   "day": 0,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Roseau\u2013South Junction",
+   "minutes": 38,
+   "alts": [
+    [
+     "Roseau\u2013South Junction",
+     38,
+     16
+    ],
+    [
+     "Warroad\u2013Sprague",
+     47,
+     29
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     96,
+     13
+    ],
+    [
+     "Baudette\u2013Rainy River",
+     105,
+     17
+    ],
+    [
+     "Pembina\u2013Emerson",
+     139,
+     123
+    ],
+    [
+     "Neche\u2013Gretna",
+     149,
+     32
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     174,
+     37
+    ]
+   ]
+  },
+  {
+   "code": "3426",
+   "name": "Roseau\u2013South Junction",
+   "lat": 48.9995,
+   "lon": -95.766,
+   "day": 8,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Warroad\u2013Sprague",
+   "minutes": 27,
+   "alts": [
+    [
+     "Warroad\u2013Sprague",
+     27,
+     29
+    ],
+    [
+     "Pinecreek\u2013Piney",
+     27,
+     4
+    ],
+    [
+     "Baudette\u2013Rainy River",
+     85,
+     17
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     103,
+     13
+    ],
+    [
+     "Pembina\u2013Emerson",
+     145,
+     123
+    ],
+    [
+     "Neche\u2013Gretna",
+     155,
+     32
+    ],
+    [
+     "International Falls\u2013Fort Frances",
+     169,
+     27
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     180,
+     37
+    ]
+   ]
+  },
+  {
+   "code": "3423",
+   "name": "Warroad\u2013Sprague",
+   "lat": 48.999,
+   "lon": -95.377,
+   "day": 15,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Roseau\u2013South Junction",
+   "minutes": 39,
+   "alts": [
+    [
+     "Roseau\u2013South Junction",
+     39,
+     16
+    ],
+    [
+     "Pinecreek\u2013Piney",
+     47,
+     4
+    ],
+    [
+     "Baudette\u2013Rainy River",
+     59,
+     17
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     123,
+     13
+    ],
+    [
+     "International Falls\u2013Fort Frances",
+     143,
+     27
+    ],
+    [
+     "Pembina\u2013Emerson",
+     166,
+     123
+    ],
+    [
+     "Neche\u2013Gretna",
+     175,
+     32
+    ]
+   ]
+  },
+  {
+   "code": "3424",
+   "name": "Baudette\u2013Rainy River",
+   "lat": 48.7187,
+   "lon": -94.593,
+   "day": 8,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Warroad\u2013Sprague",
+   "minutes": 69,
+   "alts": [
+    [
+     "Warroad\u2013Sprague",
+     69,
+     29
+    ],
+    [
+     "International Falls\u2013Fort Frances",
+     86,
+     27
+    ],
+    [
+     "Roseau\u2013South Junction",
+     95,
+     16
+    ],
+    [
+     "Pinecreek\u2013Piney",
+     103,
+     4
+    ],
+    [
+     "Lancaster\u2013Tolstoi",
+     179,
+     13
+    ]
+   ]
+  },
+  {
+   "code": "3422",
+   "name": "Dunseith\u2013Boissevain",
+   "lat": 48.999,
+   "lon": -100.053,
+   "day": 69,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Sarles\u2013Crystal City",
+   "minutes": 121,
+   "alts": [
+    [
+     "Sarles\u2013Crystal City",
+     121,
+     5
+    ],
+    [
+     "Hannah\u2013Snowflake",
+     130,
+     1
+    ],
+    [
+     "Maida\u2013Windygates",
+     142,
+     18
+    ],
+    [
+     "Northgate",
+     165,
+     45
+    ],
+    [
+     "Walhalla\u2013Winkler",
+     169,
+     37
+    ],
+    [
+     "Portal\u2013North Portal",
+     177,
+     63
+    ]
+   ]
+  },
+  {
+   "code": "3406",
+   "name": "Northgate",
+   "lat": 48.999,
+   "lon": -102.27,
+   "day": 7,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Portal\u2013North Portal",
+   "minutes": 37,
+   "alts": [
+    [
+     "Portal\u2013North Portal",
+     37,
+     63
+    ],
+    [
+     "Fortuna\u2013Oungre",
+     105,
+     24
+    ],
+    [
+     "Dunseith\u2013Boissevain",
+     165,
+     33
+    ],
+    [
+     "Raymond\u2013Regway",
+     174,
+     24
+    ]
+   ]
+  },
+  {
+   "code": "3417",
+   "name": "Fortuna\u2013Oungre",
+   "lat": 49.0,
+   "lon": -103.809,
+   "day": 9,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Raymond\u2013Regway",
+   "minutes": 77,
+   "alts": [
+    [
+     "Raymond\u2013Regway",
+     77,
+     24
+    ],
+    [
+     "Portal\u2013North Portal",
+     91,
+     63
+    ],
+    [
+     "Northgate",
+     108,
+     45
+    ]
+   ]
+  },
+  {
+   "code": "3301",
+   "name": "Raymond\u2013Regway",
+   "lat": 48.9995,
+   "lon": -104.575,
+   "day": 41,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Fortuna\u2013Oungre",
+   "minutes": 79,
+   "alts": [
+    [
+     "Fortuna\u2013Oungre",
+     79,
+     24
+    ],
+    [
+     "Portal\u2013North Portal",
+     143,
+     63
+    ],
+    [
+     "Northgate",
+     172,
+     45
+    ]
+   ]
+  },
+  {
+   "code": "3322",
+   "name": "Del Bonita",
+   "lat": 48.9985,
+   "lon": -112.79,
+   "day": 3,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Piegan\u2013Carway",
+   "minutes": 66,
+   "alts": [
+    [
+     "Piegan\u2013Carway",
+     66,
+     3
+    ],
+    [
+     "Sweetgrass\u2013Coutts",
+     83,
+     57
+    ],
+    [
+     "Whitlash\u2013Aden",
+     163,
+     3
+    ]
+   ]
+  },
+  {
+   "code": "3321",
+   "name": "Whitlash\u2013Aden",
+   "lat": 48.9973,
+   "lon": -111.259,
+   "day": 0,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Sweetgrass\u2013Coutts",
+   "minutes": 99,
+   "alts": [
+    [
+     "Sweetgrass\u2013Coutts",
+     99,
+     57
+    ],
+    [
+     "Del Bonita",
+     163,
+     60
+    ]
+   ]
+  },
+  {
+   "code": "3316",
+   "name": "Piegan\u2013Carway",
+   "lat": 48.9985,
+   "lon": -113.379,
+   "day": 5,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Del Bonita",
+   "minutes": 66,
+   "alts": [
+    [
+     "Del Bonita",
+     66,
+     60
+    ],
+    [
+     "Sweetgrass\u2013Coutts",
+     131,
+     57
+    ]
+   ]
+  },
+  {
+   "code": "3318",
+   "name": "Roosville",
+   "lat": 49.0,
+   "lon": -115.056,
+   "day": 27,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Eastport\u2013Kingsgate",
+   "minutes": 149,
+   "alts": [
+    [
+     "Eastport\u2013Kingsgate",
+     149,
+     68
+    ]
+   ]
+  },
+  {
+   "code": "3020",
+   "name": "Frontier\u2013Paterson",
+   "lat": 49.0,
+   "lon": -117.832,
+   "day": 73,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Porthill\u2013Rykerts",
+   "minutes": 130,
+   "alts": [
+    [
+     "Porthill\u2013Rykerts",
+     130,
+     29
+    ],
+    [
+     "Eastport\u2013Kingsgate",
+     160,
+     68
+    ]
+   ]
+  },
+  {
+   "code": "3308",
+   "name": "Porthill\u2013Rykerts",
+   "lat": 49.0,
+   "lon": -116.499,
+   "day": 9,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Eastport\u2013Kingsgate",
+   "minutes": 37,
+   "alts": [
+    [
+     "Eastport\u2013Kingsgate",
+     37,
+     68
+    ],
+    [
+     "Frontier\u2013Paterson",
+     129,
+     15
+    ]
+   ]
+  },
+  {
+   "code": "0108",
+   "name": "Van Buren\u2013St. Leonard",
+   "lat": 47.158,
+   "lon": -67.938,
+   "day": 41,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Houlton\u2013Woodstock",
+   "minutes": 104,
+   "alts": [
+    [
+     "Houlton\u2013Woodstock",
+     104,
+     61
+    ]
+   ]
+  },
+  {
+   "code": "0715",
+   "name": "Trout River",
+   "lat": 44.992,
+   "lon": -74.308,
+   "day": 29,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Massena\u2013Cornwall",
+   "minutes": 47,
+   "alts": [
+    [
+     "Massena\u2013Cornwall",
+     47,
+     37
+    ],
+    [
+     "Champlain\u2013Lacolle",
+     72,
+     256
+    ],
+    [
+     "Highgate Springs\u2013Philipsburg",
+     106,
+     41
+    ],
+    [
+     "Ogdensburg\u2013Prescott",
+     106,
+     61
+    ],
+    [
+     "Alexandria Bay\u2013Lansdowne",
+     156,
+     159
+    ]
+   ]
+  },
+  {
+   "code": "0211",
+   "name": "Norton\u2013Stanhope",
+   "lat": 45.01,
+   "lon": -71.794,
+   "day": 13,
+   "fit": 1,
+   "left": 0,
+   "nearest": "Derby Line\u2013Stanstead",
+   "minutes": 48,
+   "alts": [
+    [
+     "Derby Line\u2013Stanstead",
+     48,
+     124
+    ],
+    [
+     "Highgate Springs\u2013Philipsburg",
+     150,
+     41
+    ],
+    [
+     "Champlain\u2013Lacolle",
+     177,
+     256
+    ]
+   ]
+  }
+ ],
+ "top3": 0.587,
+ "total_day": 14159,
+ "period": [
+  "2025-11",
+  "2026-10"
+ ],
+ "sens": {
+  "120": [
+   "Detroit\u2013Windsor",
+   "Buffalo\u2013Niagara Falls",
+   "Port Huron\u2013Sarnia",
+   "Blaine\u2013Surrey"
+  ],
+  "180": [
+   "Detroit\u2013Windsor",
+   "Buffalo\u2013Niagara Falls",
+   "Port Huron\u2013Sarnia",
+   "Blaine\u2013Surrey"
+  ],
+  "240": [
+   "Detroit\u2013Windsor",
+   "Buffalo\u2013Niagara Falls",
+   "Port Huron\u2013Sarnia",
+   "Blaine\u2013Surrey"
+  ]
+ },
+ "record": {
+  "detroit": [
+   143739,
+   "2016-06"
+  ],
+  "huron": [
+   97358,
+   "2025-03"
+  ]
+ },
+ "series": {
+  "months": [
+   "2019-01",
+   "2019-02",
+   "2019-03",
+   "2019-04",
+   "2019-05",
+   "2019-06",
+   "2019-07",
+   "2019-08",
+   "2019-09",
+   "2019-10",
+   "2019-11",
+   "2019-12",
+   "2020-01",
+   "2020-02",
+   "2020-03",
+   "2020-04",
+   "2020-05",
+   "2020-06",
+   "2020-07",
+   "2020-08",
+   "2020-09",
+   "2020-10",
+   "2020-11",
+   "2020-12",
+   "2021-01",
+   "2021-02",
+   "2021-03",
+   "2021-04",
+   "2021-05",
+   "2021-06",
+   "2021-07",
+   "2021-08",
+   "2021-09",
+   "2021-10",
+   "2021-11",
+   "2021-12",
+   "2022-01",
+   "2022-02",
+   "2022-03",
+   "2022-04",
+   "2022-05",
+   "2022-06",
+   "2022-07",
+   "2022-08",
+   "2022-09",
+   "2022-10",
+   "2022-11",
+   "2022-12",
+   "2023-01",
+   "2023-02",
+   "2023-03",
+   "2023-04",
+   "2023-05",
+   "2023-06",
+   "2023-07",
+   "2023-08",
+   "2023-09",
+   "2023-10",
+   "2023-11",
+   "2023-12",
+   "2024-01",
+   "2024-02",
+   "2024-03",
+   "2024-04",
+   "2024-05",
+   "2024-06",
+   "2024-07",
+   "2024-08",
+   "2024-09",
+   "2024-10",
+   "2024-11",
+   "2024-12",
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06",
+   "2026-07",
+   "2026-08",
+   "2026-09",
+   "2026-10"
+  ],
+  "detroit": [
+   127021,
+   120450,
+   135787,
+   126796,
+   138678,
+   134385,
+   120143,
+   132284,
+   131060,
+   135284,
+   127314,
+   112092,
+   124658,
+   124071,
+   116326,
+   60764,
+   74341,
+   120369,
+   119622,
+   127193,
+   126753,
+   125777,
+   122676,
+   110746,
+   117930,
+   108777,
+   132291,
+   109703,
+   110536,
+   119238,
+   109851,
+   120889,
+   112309,
+   120954,
+   124705,
+   111394,
+   111657,
+   88133,
+   131470,
+   117973,
+   123017,
+   120863,
+   110901,
+   129822,
+   120287,
+   123450,
+   126756,
+   110524,
+   126872,
+   117684,
+   138200,
+   120090,
+   139370,
+   138329,
+   135359,
+   136502,
+   135270,
+   134642,
+   132272,
+   107941,
+   130404,
+   125834,
+   125807,
+   129164,
+   125617,
+   119302,
+   108157,
+   110996,
+   112185,
+   114933,
+   101778,
+   93695,
+   103463,
+   94693,
+   108243,
+   93192,
+   91782,
+   91158,
+   93826,
+   89461,
+   96952,
+   98288,
+   87375,
+   83681,
+   84522,
+   90794,
+   104796,
+   104001,
+   114190,
+   122963,
+   114737,
+   128912,
+   130451,
+   131014
+  ],
+  "huron": [
+   67543,
+   59920,
+   68906,
+   69254,
+   72056,
+   69843,
+   67681,
+   68578,
+   68602,
+   70815,
+   66692,
+   58651,
+   62752,
+   60630,
+   62346,
+   37141,
+   41868,
+   61807,
+   63478,
+   66926,
+   70971,
+   71743,
+   68252,
+   61367,
+   63057,
+   60433,
+   76205,
+   69864,
+   72602,
+   76566,
+   68330,
+   74274,
+   72610,
+   75319,
+   74620,
+   66474,
+   65242,
+   72996,
+   84160,
+   74490,
+   78854,
+   76917,
+   68539,
+   75415,
+   71565,
+   74163,
+   71869,
+   59395,
+   66811,
+   61705,
+   73768,
+   64362,
+   73876,
+   71565,
+   58103,
+   57276,
+   63062,
+   68254,
+   66468,
+   57010,
+   64502,
+   65955,
+   70230,
+   76924,
+   78635,
+   73617,
+   78224,
+   80757,
+   83787,
+   86787,
+   83339,
+   73465,
+   85029,
+   83311,
+   97358,
+   88560,
+   89836,
+   90357,
+   88652,
+   88616,
+   95999,
+   93346,
+   84924,
+   74788,
+   71718,
+   75193,
+   91285,
+   83296,
+   73674,
+   72682,
+   67793,
+   64863,
+   61473,
+   60881
+  ]
+ },
+ "years": {
+  "2019": [
+   128441,
+   67378
+  ],
+  "2020": [
+   112775,
+   60773
+  ],
+  "2021": [
+   116548,
+   70863
+  ],
+  "2022": [
+   117904,
+   72800
+  ],
+  "2023": [
+   130211,
+   65188
+  ],
+  "2024": [
+   116489,
+   76352
+  ],
+  "2025": [
+   94343,
+   88398
+  ],
+  "2026": [
+   112638,
+   72286
+  ]
+ },
+ "after": {
+  "detroit": 130126,
+  "huron": 62406
+ }
+}

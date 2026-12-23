@@ -1,0 +1,10 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import {readFileSync} from 'node:fs';
+const u=p=>new URL('../'+p,import.meta.url), D=JSON.parse(readFileSync(u('web/data/study.json'))), js=readFileSync(u('web/js/page.js'),'utf8'), html=readFileSync(u('web/index.html'),'utf8');
+test('headline: no blocked crossing had all its trucks replaced',()=>{for(const e of D.events) assert.ok(Math.max(...e.took)<1&&Math.min(...e.took)>0,e.name)});
+test('blocked crossings really lost trucks under every method',()=>{for(const e of D.events){assert.equal(e.missing.length,4);assert.ok(e.missing.every(v=>v<0))}});
+test('Del Bonita spike is ten times any other month',()=>{const f=D.farm.find(x=>x[0]==='2022-02')[1];assert.ok(D.farm.filter(x=>x[0]!=='2022-02').every(x=>x[1]*10<f))});
+test('three busiest crossings carry more than half',()=>assert.ok(D.top3>.5&&D.top3<.65));
+test('shift between Detroit and Port Huron goes the way the text says',()=>{const y=D.years;assert.ok(y[2025][0]<y[2024][0]&&y[2024][0]<y[2023][0]&&y[2025][1]>y[2024][1]&&y[2024][1]>y[2023][1]);assert.ok(D.record.detroit[0]>D.after.detroit)});
+test('left-over trucks never exceed traffic and shares are 0 to 1',()=>{for(const p of D.ports) assert.ok(p.left<=p.day+1&&p.fit>=0&&p.fit<=1,p.name)});
+test('page discloses its limits',()=>{for(const t of ['not those going to Canada','crossed later','opening hours','vaccine rule','placed by hand']) assert.ok(js.includes(t),t)});
+test('every element the script fills exists; no outside scripts',()=>{for(const [,i] of js.matchAll(/\$\("(\w+)"\)/g)) assert.ok(html.includes(`id="${i}"`),i);assert.ok(!/src="https?:/.test(html))});
